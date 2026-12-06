@@ -120,3 +120,7 @@ Bu proje açık kaynaklıdır ve katkılara açıktır. Yeni bir ajan fikriniz m
 <p><i>"Designing scalable, autonomous, and cognitive systems for the next era of computing."</i></p>
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
