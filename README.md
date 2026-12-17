@@ -44,7 +44,7 @@ Bir AI Agent'ı "Zeki" kılan yapı taşları bu repoda şu şekilde ele alını
 
 ---
 
-## � Repository Haritası
+## • Repository Haritası
 
 ```
 AI-Agent-Universe/
@@ -57,7 +57,7 @@ AI-Agent-Universe/
 
 ---
 
-## �️ Teknoloji Yığını (Tech Stack)
+## •️ Teknoloji Yığını (Tech Stack)
 
 | Kategori | Teknolojiler |
 | :--- | :--- |
@@ -69,7 +69,7 @@ AI-Agent-Universe/
 
 ---
 
-## � Öne Çıkan Projeler
+## • Öne Çıkan Projeler
 
 ### 1. 🕵️‍♂️ Autonomous Market Researcher
 > **Framework:** CrewAI
@@ -85,7 +85,7 @@ Binlerce sayfalık dava dosyalarını ve içtihatları saniyeler içinde tarayar
 
 ---
 
-## �️ Öğrenme Yol Haritası (Roadmap)
+## •️ Öğrenme Yol Haritası (Roadmap)
 
 - [x] **Prompt Engineering Mastery:** Zero-shot, Few-shot, CoT.
 - [x] **Tool Calling:** LLM'lerin dış dünyayla etkileşime geçmesi.
